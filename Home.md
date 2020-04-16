@@ -13,3 +13,5 @@ For the class of systems to which it applies, sliding controller design provides
 trade-offs between modeling and performance to be quantified in a simple fashion, it can illuminate the whole design process. Sliding control has been successfully applied to robot manipulators, underwater vehicles, automotive transmissions and engines, high-performance electric motors, and power systems.
 
  -- from Slotine, Jean-Jacques E., and Weiping Li. Applied nonlinear control. Vol. 199. No. 1. Englewood Cliffs, NJ: Prentice hall, 1991.
+
+The tutorial slides are available in this repository: <https://github.com/SMARTlab-Purdue/robust-control-tutorial/blob/master/robustControl_nonlinearSystems_tmina.pdf>
